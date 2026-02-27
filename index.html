@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ISLAND VIBE TOURS & EVENTS - 沖縄の感動をプロデュース。プレミアムなツアーから大規模イベント、ロケ撮影まで、最高の沖縄体験を提供します。">
+  <meta name="keywords" content="沖縄, ツアー, イベント企画, ロケ撮影, 観光, アイランドバイブ">
+  <title>ISLAND VIBE TOURS & EVENTS | 沖縄体験のスペシャリスト</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- =====================================================
+       Header / Navigation
+       ===================================================== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">🏝️</div>
+        <span>ISLAND VIBE</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#tours" class="nav-link">ツアー案内</a>
+        <a href="#projects" class="nav-link">実績・事例</a>
+        <a href="#about" class="nav-link">私たちについて</a>
+        <a href="#contact" class="nav-cta">お問い合わせ</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="メニュー">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       Hero Section
+       ===================================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-background">
+      <div class="hero-slideshow" id="heroSlideshow">
+        <!-- Slides populated by JS -->
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content" id="heroContent">
+      <div class="hero-text-item active">
+        <p class="hero-tagline">EXPERIENCE × MOMENT × OKINAWA</p>
+        <h1 class="hero-title">まだ見ぬ<span>感動</span>を、<br>沖縄の風と共に。</h1>
+        <p class="hero-description">ISLAND VIBEは、沖縄の真の魅力を引き出す体験のスペシャリスト。<br>特別なツアーから、心に刻まれる瞬間をプロデュースします。</p>
+      </div>
+    </div>
+    <div class="hero-buttons">
+      <a href="#tours" class="btn btn-primary">🌺 ツアーを探す</a>
+      <a href="#contact" class="btn btn-outline">📅 企画のご相談はこちら</a>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Section: Local Guide (観光客向け)
+       ===================================================== -->
+  <section class="section local-guide" id="tours">
+    <div class="container">
+      <div class="guide-intro reveal">
+        <span class="guide-intro-badge">✨ OUR SERVICES</span>
+        <h2 class="section-title">プレミアム・エクスペリエンス</h2>
+        <p>
+          ガイドブックには載っていない特別な体験をプロデュースします。<br>
+          お客様のニーズに合わせた、オーダーメイドなプランニングが可能です。
+        </p>
+      </div>
+
+      <div class="grid grid-3" id="guideGrid">
+        <!-- Dynamic content loaded from Spreadsheet -->
+
+        <!-- Tour Card 1 -->
+        <article class="card reveal">
+          <div class="card-image">
+            <img data-src="01819642-0E81-45FF-8414-7B66DE9B2E7C.webp" alt="プライベートツアー" class="lazy">
+          </div>
+          <div class="card-content">
+            <span class="card-category">Luxury Tour</span>
+            <h3 class="card-title">究極の秘境巡りツアー</h3>
+            <p class="card-description">
+              地元ガイドだけが知る、誰もいない秘密のビーチや神秘的な鍾乳洞を巡るプレミアムな旅。
+            </p>
+            <div class="card-comment">
+              <div class="card-comment-author">
+                <span class="card-comment-name">コンシェルジュより</span>
+              </div>
+              <p class="card-comment-text">
+                「日常を忘れ、沖縄の原風景に癒やされる最高の癒やしを提供します。」
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tour Card 2 -->
+        <article class="card reveal">
+          <div class="card-image">
+            <img data-src="1F7CD488-3397-466B-8C0E-7EDB03C39888.webp" alt="イベントコーディネート" class="lazy">
+          </div>
+          <div class="card-content">
+            <span class="card-category">Event Design</span>
+            <h3 class="card-title">イベント・ライブ企画</h3>
+            <p class="card-description">
+              ビーチパーティーから本格的な屋外コンサートまで、沖縄のロケーションを最大限に活かしたイベントを演出。
+            </p>
+            <div class="card-comment">
+              <div class="card-comment-author">
+                <span class="card-comment-name">コンシェルジュより</span>
+              </div>
+              <p class="card-comment-text">
+                「音響、照明、運営まで、エンタメの熱量を沖縄の空の下で実現します。」
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tour Card 3 -->
+        <article class="card reveal">
+          <div class="card-image">
+            <img data-src="3E1390E2-9097-49F4-A1DC-0D8D778D153E.webp" alt="ロケコーディネート" class="lazy">
+          </div>
+          <div class="card-content">
+            <span class="card-category">Location Scouting</span>
+            <h3 class="card-title">撮影・ロケコーディネート</h3>
+            <p class="card-description">
+              映画、CM、雑誌などの撮影における最適な場所の提案から、宿泊・移動の手配までトータルにサポート。
+            </p>
+            <div class="card-comment">
+              <div class="card-comment-author">
+                <span class="card-comment-name">コンシェルジュより</span>
+              </div>
+              <p class="card-comment-text">
+                「最高の一枚、一瞬を撮るための、プロフェッショナルな現場環境を整えます。」
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Section: Works (エンタメ関係者向け)
+       ===================================================== -->
+  <section class="section works" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">
+        実績・プロデュース事例
+      </h2>
+      <p class="guide-intro reveal" style="color: rgba(255,255,255,0.8); margin-bottom: 3rem;">
+        ISLAND VIBEが手がけた数々の実績。<br>
+        ツアー、企画、コンサルティングまで幅広くサポートしています。
+      </p>
+
+      <div class="grid grid-2" id="worksGrid">
+        <!-- Dynamic content loaded from Spreadsheet -->
+
+        <!-- Project Card 1 -->
+        <article class="card work-card reveal">
+          <div class="card-image">
+            <span class="work-badge">Event Produce</span>
+            <img data-src="12.webp" alt="ビーチフェスティバル" class="lazy">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title" style="color: white;">アイランド・ミュージックフェス</h3>
+            <p class="card-description" style="color: rgba(255,255,255,0.7);">
+              沖縄の自然を舞台にした野外イベントのトータルプロデュース。会場設営から運営まで一貫してサポート。
+            </p>
+            <div class="work-details">
+              <span class="work-detail">📅 2024年10月開催</span>
+              <span class="work-detail">📍 那覇市某ビーチ</span>
+              <span class="work-detail">👥 1,000名動員</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="card work-card reveal">
+          <div class="card-image">
+            <span class="work-badge">Location Support</span>
+            <img data-src="DB06FD13-2233-44EF-84F0-74C64BCCB059.webp" alt="CM撮影" class="lazy">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title" style="color: white;">大手アパレル企業：夏の新作ロケ撮影</h3>
+            <p class="card-description" style="color: rgba(255,255,255,0.7);">
+              ラグジュアリーヴィラと秘境ビーチのロケ地選定から、現場の進行管理までをフルサポート。
+            </p>
+            <div class="work-details">
+              <span class="work-detail">📅 2024年6月完了</span>
+              <span class="work-detail">📍 宮古・石垣エリア</span>
+              <span class="work-detail">📸 ロケ地5カ所提供</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="#contact" class="btn btn-primary">
+          🤝 ブッキング・企画のご相談
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Section: CEO (代表キャラクター)
+       ===================================================== -->
+  <section class="section ceo-section" id="about">
+    <div class="container">
+      <div class="ceo-content">
+        <div class="ceo-image-wrapper reveal">
+          <div class="ceo-image">
+            <img src="01819642-0E81-45FF-8414-7B66DE9B2E7C.webp" alt="ISLAND VIBE チーム">
+          </div>
+          <div class="ceo-image-decoration"></div>
+        </div>
+
+        <div class="ceo-info reveal">
+          <h2 class="ceo-name">私たちについて</h2>
+          <p class="ceo-title">ISLAND VIBE チーム一同</p>
+          <p class="ceo-message">
+            「沖縄の真の価値を、体験を通じて伝える」をモットーに、<br>
+            形式的な観光ではない、心が躍る瞬間をプロデュースしています。<br><br>
+            生まれ育った沖縄の大自然と、そこに根付く文化、そしてエンターテインメントの力を信じ、<br>
+            訪れるすべての皆様に、一生忘れられない思い出をお届けします。
+          </p>
+        </div>
+      </div>
+
+      <!-- SNS-style Daily Section -->
+      <div class="ceo-daily reveal" id="ceoDailySection">
+        <h3 class="ceo-daily-title">
+          📱 アイランド・ダイアリー
+        </h3>
+
+        <div id="dailyPosts">
+          <!-- Dynamic content loaded from Spreadsheet -->
+
+          <!-- Sample Post 1 -->
+          <div class="daily-post">
+            <div class="daily-post-header">
+              <img src="01819642-0E81-45FF-8414-7B66DE9B2E7C.webp" alt="代表" class="daily-post-avatar">
+              <div class="daily-post-meta">
+                <div class="daily-post-name">ISLAND VIBE 代表</div>
+                <div class="daily-post-date">2026.01.23</div>
+              </div>
+            </div>
+            <p class="daily-post-content">
+              今日も最高の沖縄日和☀️ 海がキレイすぎて仕事が手につかない...（笑）<br>
+              午後からはライブの打ち合わせ！楽しみ！🎤
+            </p>
+            <div class="daily-post-image">
+              <img data-src="1F7CD488-3397-466B-8C0E-7EDB03C39888.webp" alt="沖縄の海" class="lazy">
+            </div>
+          </div>
+
+          <!-- Sample Post 2 -->
+          <div class="daily-post">
+            <div class="daily-post-header">
+              <img src="01819642-0E81-45FF-8414-7B66DE9B2E7C.webp" alt="代表" class="daily-post-avatar">
+              <div class="daily-post-meta">
+                <div class="daily-post-name">ISLAND VIBE 代表</div>
+                <div class="daily-post-date">2026.01.20</div>
+              </div>
+            </div>
+            <p class="daily-post-content">
+              プレミアム・ビーチイベントが無事終了！🎉<br>
+              最高のロケーションで、お客様に喜んでいただけることが私たちの喜びです。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Section: Social Integration Appeal
+       ===================================================== -->
+  <section class="section social-appeal reveal" id="social">
+    <div class="container">
+      <div class="social-appeal-card">
+        <div class="social-icon">📸</div>
+        <div class="social-text">
+          <h3>リアルタイムな情報を、自動で。</h3>
+          <p>
+            当サイトのギャラリーはInstagramと完全同期が可能です。<br>
+            SNSを更新するだけでサイト内の画像も自動で最新化。運用コストを最小限に抑えつつ、常に鮮度の高い情報を発信できます。
+          </p>
+          <div class="social-badge">API連携オプション対応</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Section: Contact
+       ===================================================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">お問い合わせ</h2>
+
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <h3>ISLAND VIBE TOURS & EVENTS</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>所在地</strong><br>
+              〒900-0021 沖縄県那覇市泉崎１丁目２−２
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>メール</strong><br>
+              info@island-vibe.jp
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div>
+              <strong>営業時間</strong><br>
+              10:00 - 19:00 (年中無休)
+            </div>
+          </div>
+
+          <div class="contact-line-wrapper" style="margin-top: 2rem;">
+            <a href="https://line.me/R/ti/p/@yourid" class="btn btn-secondary"
+              style="width: 100%; background: #06C755; box-shadow: 0 4px 15px rgba(6, 199, 85, 0.3);">
+              <span>💬 LINEでのお気軽お問い合わせ</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label class="form-label" for="name">お名前 *</label>
+            <input type="text" id="name" class="form-input" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">メールアドレス *</label>
+            <input type="email" id="email" class="form-input" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="subject">お問い合わせ種別</label>
+            <select id="subject" class="form-input">
+              <option value="">選択してください</option>
+              <option value="tour">ツアー予約・相談</option>
+              <option value="event">イベント企画相談</option>
+              <option value="location">ロケコーディネート依頼</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">メッセージ *</label>
+            <textarea id="message" class="form-textarea" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            送信する →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Footer
+       ===================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon" style="color: white; border: 1px solid white;">🏝️</div>
+            <span style="color: white;">ISLAND VIBE</span>
+          </a>
+          <p class="footer-description">
+            沖縄の真の魅力を引き出す体験を。<br>
+            まだ見ぬ感動を、プロデュースします。
+          </p>
+        </div>
+
+        <div class="footer-links-section">
+          <h4 class="footer-title">サービス</h4>
+          <ul class="footer-links">
+            <li><a href="#tours">プレミアムツアー</a></li>
+            <li><a href="#projects">イベント制作</a></li>
+            <li><a href="#projects">ロケコーディネート</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-section">
+          <h4 class="footer-title">企業情報</h4>
+          <ul class="footer-links">
+            <li><a href="#about">私たちについて</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+            <li><a href="#">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-section">
+          <h4 class="footer-title">SNS</h4>
+          <ul class="footer-links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ISLAND VIBE TOURS & EVENTS / SHOWTIMEBOXX All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="トップへ戻る">
+    ↑
+  </button>
+
+  <!-- Scripts -->
+  <script src="spreadsheet-loader.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
